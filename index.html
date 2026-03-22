@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infinite Tic Tac Toe</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="menu-icon" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        
+        <div class="theme-menu" id="themeMenu">
+            <div class="theme-option" data-theme="default">
+                <div class="theme-preview default-theme"></div>
+                <span>Default</span>
+            </div>
+            <div class="theme-option" data-theme="dark">
+                <div class="theme-preview dark-theme"></div>
+                <span>Dark</span>
+            </div>
+            <div class="theme-option" data-theme="light">
+                <div class="theme-preview light-theme"></div>
+                <span>Light</span>
+            </div>
+        </div>
+        
+        <header class="header">
+            <div class="header-content">
+                <h1 class="title">Tic Tac Toe</h1>
+                <p class="subtitle">Challenge yourself to victory</p>
+            </div>
+        </header>
+
+        <main class="main">
+            <div class="game-card">
+                <div class="players-indicator">
+                    <div class="player-badge x-player">
+                        <span class="player-name">X</span>
+                    </div>
+                    <div class="vs-badge">VS</div>
+                    <div class="player-badge o-player">
+                        <span class="player-name">O</span>
+                    </div>
+                </div>
+
+                <div id="status" class="status">Player X's turn</div>
+
+                <div id="board" class="board"></div>
+
+                <button id="reset" class="btn-reset">
+                    <span class="btn-text">New Game</span>
+                </button>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Make three in a row to win • Marks fade after 5 moves</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
